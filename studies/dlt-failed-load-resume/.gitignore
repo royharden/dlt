@@ -1,0 +1,11 @@
+.venv/
+.venv-run/
+.tools/
+upstream/
+work/
+__pycache__/
+.pytest_cache/
+*.duckdb
+*.duckdb.wal
+*.egg-info/
+*.pyc
