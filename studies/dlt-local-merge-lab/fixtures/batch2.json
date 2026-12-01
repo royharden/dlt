@@ -1,0 +1,4 @@
+[
+  {"id": "B", "name": "Bolt revised", "quantity": 12, "category": "hardware"},
+  {"id": "C", "name": "Clamp", "quantity": 3, "category": "tools"}
+]
